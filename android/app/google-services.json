@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "834580967382",
+    "project_id": "call-access",
+    "storage_bucket": "call-access.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:834580967382:android:4bc2064788d2f2c0db3e77",
+        "android_client_info": {
+          "package_name": "com.example.securecall_access"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_Oj54fA_V92Em9rCXSp-rHSHIUFomqMI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
